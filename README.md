@@ -65,7 +65,7 @@ Application entry point containing the `main()` method.
 1. Clone the repository.
 2. Open Eclipse.
 3. Import the project:
-   - File → Import → Existing Projects into Workspace
+   - File -> Import -> Existing Projects into Workspace
 4. Select the project folder.
 5. Run `CardGameTester.java`.
 
