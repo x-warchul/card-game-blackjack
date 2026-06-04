@@ -32,7 +32,7 @@ The game supports multiple rounds and maintains a running leaderboard throughout
 
 - Java
 - Eclipse IDE
-- Java Collections Framework (`ArrayList`)
+- Java Collections Framework
 
 ---
 
