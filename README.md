@@ -89,11 +89,6 @@ java -jar CardGame.jar
 6. Results are recorded on the leaderboard.
 7. Continue playing additional rounds or exit the game.
 
----
-
-## Screenshot
-
-Add a screenshot of a sample game session here.
 
 ---
 
@@ -101,4 +96,3 @@ Add a screenshot of a sample game session here.
 
 Xander Warchulski
 
-Developed March 2025.
